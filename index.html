@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fuad Hasan — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <div class="profile">
+      <img id="avatar" src="https://i.ibb.co.com/vvMpKCJg/FUAD-HASAN.jpg"
+           alt="Fuad Hasan" onerror="this.onerror=null;this.src='https://via.placeholder.com/160x160?text=Fuad';">
+      <h2>K. M. Fuad Hasan</h2>
+      <p class="role">BSc Student • Web & Linux Expert</p>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html" class="active" data-tooltip="Home"><span>Home</span></a></li>
+        <li><a href="education.html" data-tooltip="Education"><span>Education</span></a></li>
+        <li><a href="skills.html" data-tooltip="Skills"><span>Skills</span></a></li>
+        <li><a href="projects.html" data-tooltip="Projects"><span>Projects</span></a></li>
+        <li><a href="blog.html" data-tooltip="Blog"><span>Blog</span></a></li>
+        <li><a href="contact.html" data-tooltip="Contact"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a class="btn" href="#" onclick="alert('Download CV - replace with real CV link')">Download CV</a>
+      <div class="socials">
+        <a href="https://fuadit.me" target="_blank" rel="noopener">Website</a> |
+        <a href="https://linkedin.com/in/fuadhasan" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/fuadhasan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+      <h1 class="site-title">Portfolio</h1>
+    </header>
+
+    <main class="content">
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Fuad Hasan</h1>
+          <p class="hero-tagline">Full Stack Developer | Linux Systems Engineer | Cloud Enthusiast</p>
+          
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">25+</span>
+              <span class="stat-label">Technologies Mastered</span>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Learn More</a>
+            <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        <figure class="hero-avatar">
+          <img src="https://i.ibb.co.com/vvMpKCJg/FUAD-HASAN.jpg" alt="Fuad Hasan" onerror="this.onerror=null;this.src='https://via.placeholder.com/260x260?text=Fuad'">
+        </figure>
+      </section>
+
+      <section id="about" class="card">
+        <h3>About Me</h3>
+        <p class="about-intro">As a dedicated full-stack developer and Linux systems specialist, I bring a unique blend of technical expertise and creative problem-solving to every project. Currently pursuing my BSc in Computer Science at Southeast University, I've developed proficiency in modern web frameworks, cloud infrastructure, and system administration.</p>
+        
+        <div class="expertise-grid">
+          <div class="expertise-item">
+            <div class="expertise-icon">🚀</div>
+            <h4>Performance Optimization</h4>
+            <p>Optimizing applications for speed, scalability, and user experience using best practices and modern tools.</p>
+          </div>
+          <div class="expertise-item">
+            <div class="expertise-icon">🔧</div>
+            <h4>System Administration</h4>
+            <p>Expert-level Linux server management, deployment automation, and infrastructure maintenance.</p>
+          </div>
+          <div class="expertise-item">
+            <div class="expertise-icon">💡</div>
+            <h4>Problem Solving</h4>
+            <p>Analytical approach to complex technical challenges with clean, maintainable code solutions.</p>
+          </div>
+          <div class="expertise-item">
+            <div class="expertise-icon">🌐</div>
+            <h4>Full-Stack Development</h4>
+            <p>End-to-end web application development from database design to responsive frontend interfaces.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Current Focus</h3>
+        <div class="focus-areas">
+          <div class="focus-item">
+            <span class="focus-badge">Learning</span>
+            <span>Advanced React Patterns & Next.js</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-badge">Building</span>
+            <span>Microservices Architecture with Docker</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-badge">Exploring</span>
+            <span>Cloud-Native Development (Azure/AWS)</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="education-preview" class="card two-col">
+        <div>
+          <h3>Education</h3>
+          <p><strong>BSc (ongoing)</strong> — Southeast University</p>
+          <p>Coursework in Software Engineering, Web Development, Data Structures, and Systems.</p>
+          <p><a href="education.html">Read more</a></p>
+        </div>
+        <div>
+          <h3>Skills (preview)</h3>
+          <ul class="skill-list">
+            <li>Linux — Expert</li>
+            <li>JavaScript / HTML / CSS — Advanced</li>
+            <li>WordPress / PHP — Advanced</li>
+          </ul>
+          <p><a href="skills.html">See all skills</a></p>
+        </div>
+      </section>
+
+      <section id="blog-preview" class="card">
+        <h3>Latest posts</h3>
+        <ul class="post-list">
+          <li><a href="blog.html#post1">Secrets of Writing Clean Code</a></li>
+          <li><a href="blog.html#post2">Designing Creative Portfolios: Step-by-Step</a></li>
+          <li><a href="blog.html#post3">Guide to Blogging: Engaging Your Readers</a></li>
+        </ul>
+      </section>
+
+      <section id="contact-preview" class="card">
+        <h3>Contact</h3>
+        <p>Want to work together? <a href="contact.html">Send a message</a> or <a href="mailto:youremail@example.com">email me</a>.</p>
+      </section>
+
+      <section class="cta-section card">
+        <div class="cta-content">
+          <h3>Ready to Work Together?</h3>
+          <p>Let's discuss your project and bring your ideas to life with modern web technologies and best practices.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-large">Start a Project</a>
+            <a href="projects.html" class="btn btn-outline">View My Work</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> K. M. Fuad Hasan — Built with HTML, CSS & JS</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

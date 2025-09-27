@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog — Fuad Hasan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <div class="profile">
+      <img src="https://i.ibb.co.com/vvMpKCJg/FUAD-HASAN.jpg" alt="Fuad Hasan" onerror="this.onerror=null;this.src='https://via.placeholder.com/160x160?text=Fuad';">
+      <h2>K. M. Fuad Hasan</h2>
+      <p class="role">BSc Student • Web & Linux Expert</p>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html" data-tooltip="Home"><span>Home</span></a></li>
+        <li><a href="education.html" data-tooltip="Education"><span>Education</span></a></li>
+        <li><a href="skills.html" data-tooltip="Skills"><span>Skills</span></a></li>
+        <li><a href="projects.html" data-tooltip="Projects"><span>Projects</span></a></li>
+        <li><a href="blog.html" class="active" data-tooltip="Blog"><span>Blog</span></a></li>
+        <li><a href="contact.html" data-tooltip="Contact"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a class="btn" href="#" onclick="alert('Download CV - replace with real CV link')">Download CV</a>
+      <div class="socials">
+        <a href="https://fuadit.me" target="_blank" rel="noopener">Website</a> |
+        <a href="https://linkedin.com/in/fuadhasan" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/fuadhasan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <button id="menu-toggle" class="menu-btn">☰</button>
+      <h1 class="site-title">Blog</h1>
+    </header>
+
+    <main class="content">
+      <section class="blog-intro card">
+        <h2>Tech Insights & Tutorials</h2>
+        <p>Sharing knowledge, experiences, and insights from my journey in web development, system administration, and emerging technologies.</p>
+      </section>
+
+      <article class="blog-post card featured">
+        <div class="post-meta">
+          <span class="post-date">September 25, 2024</span>
+          <span class="post-category">Web Development</span>
+          <span class="post-read-time">8 min read</span>
+        </div>
+        <h2>Modern React Patterns: Hooks, Context, and Performance Optimization</h2>
+        <div class="post-excerpt">
+          <p>Explore advanced React patterns that every developer should know in 2024. From custom hooks to context optimization, learn how to build scalable and maintainable React applications.</p>
+          <div class="post-highlights">
+            <ul>
+              <li>Custom Hook patterns for reusable logic</li>
+              <li>Context API best practices and performance pitfalls</li>
+              <li>Memoization strategies with useMemo and useCallback</li>
+              <li>Code splitting and lazy loading techniques</li>
+            </ul>
+          </div>
+        </div>
+        <div class="post-tags">
+          <span class="tag">React</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Performance</span>
+          <span class="tag">Best Practices</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-post card">
+        <div class="post-meta">
+          <span class="post-date">September 20, 2024</span>
+          <span class="post-category">DevOps</span>
+          <span class="post-read-time">12 min read</span>
+        </div>
+        <h2>Docker Container Orchestration: From Development to Production</h2>
+        <div class="post-excerpt">
+          <p>A comprehensive guide to containerizing applications with Docker and deploying them in production environments. Learn about multi-stage builds, security best practices, and orchestration strategies.</p>
+          <div class="post-highlights">
+            <ul>
+              <li>Multi-stage Docker builds for optimized images</li>
+              <li>Container security and vulnerability scanning</li>
+              <li>Docker Compose for local development</li>
+              <li>Production deployment with Docker Swarm</li>
+            </ul>
+          </div>
+        </div>
+        <div class="post-tags">
+          <span class="tag">Docker</span>
+          <span class="tag">DevOps</span>
+          <span class="tag">Linux</span>
+          <span class="tag">Deployment</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-post card">
+        <div class="post-meta">
+          <span class="post-date">September 15, 2024</span>
+          <span class="post-category">System Administration</span>
+          <span class="post-read-time">10 min read</span>
+        </div>
+        <h2>Linux Server Hardening: Security Best Practices for 2024</h2>
+        <div class="post-excerpt">
+          <p>Essential security measures every Linux administrator should implement. From firewall configuration to intrusion detection, protect your servers from modern threats.</p>
+          <div class="post-highlights">
+            <ul>
+              <li>SSH key authentication and fail2ban setup</li>
+              <li>Firewall configuration with UFW and iptables</li>
+              <li>System monitoring and log analysis</li>
+              <li>Automated security updates and patches</li>
+            </ul>
+          </div>
+        </div>
+        <div class="post-tags">
+          <span class="tag">Linux</span>
+          <span class="tag">Security</span>
+          <span class="tag">Server</span>
+          <span class="tag">Administration</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-post card">
+        <div class="post-meta">
+          <span class="post-date">September 10, 2024</span>
+          <span class="post-category">Web Performance</span>
+          <span class="post-read-time">6 min read</span>
+        </div>
+        <h2>Web Vitals Optimization: Achieving Perfect Lighthouse Scores</h2>
+        <div class="post-excerpt">
+          <p>Master the art of web performance optimization. Learn practical techniques to improve Core Web Vitals and achieve perfect Lighthouse scores for better user experience and SEO.</p>
+          <div class="post-highlights">
+            <ul>
+              <li>Understanding Core Web Vitals metrics</li>
+              <li>Image optimization and lazy loading strategies</li>
+              <li>CSS and JavaScript optimization techniques</li>
+              <li>Caching strategies and CDN implementation</li>
+            </ul>
+          </div>
+        </div>
+        <div class="post-tags">
+          <span class="tag">Performance</span>
+          <span class="tag">SEO</span>
+          <span class="tag">Optimization</span>
+          <span class="tag">Web Vitals</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <article class="blog-post card">
+        <div class="post-meta">
+          <span class="post-date">September 5, 2024</span>
+          <span class="post-category">Career Development</span>
+          <span class="post-read-time">7 min read</span>
+        </div>
+        <h2>Building a Developer Portfolio That Gets You Hired</h2>
+        <div class="post-excerpt">
+          <p>Practical tips for creating a standout developer portfolio. From project selection to storytelling, learn how to showcase your skills effectively to potential employers.</p>
+          <div class="post-highlights">
+            <ul>
+              <li>Choosing the right projects to showcase</li>
+              <li>Writing compelling project descriptions</li>
+              <li>Design principles for developer portfolios</li>
+              <li>SEO and accessibility considerations</li>
+            </ul>
+          </div>
+        </div>
+        <div class="post-tags">
+          <span class="tag">Career</span>
+          <span class="tag">Portfolio</span>
+          <span class="tag">Design</span>
+          <span class="tag">Professional Development</span>
+        </div>
+        <a href="#" class="read-more">Read Full Article →</a>
+      </article>
+
+      <section class="newsletter-signup card">
+        <div class="newsletter-content">
+          <h3>Stay Updated with Latest Tech Insights</h3>
+          <p>Get notified when I publish new articles about web development, system administration, and emerging technologies.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="newsletter-note">No spam, just quality content. Unsubscribe anytime.</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year5"></span> Fuad Hasan</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

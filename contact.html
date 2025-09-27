@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Fuad Hasan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar" class="sidebar">
+    <div class="profile">
+      <img src="https://i.ibb.co.com/vvMpKCJg/FUAD-HASAN.jpg" alt="Fuad Hasan" onerror="this.onerror=null;this.src='https://via.placeholder.com/160x160?text=Fuad';">
+      <h2>K. M. Fuad Hasan</h2>
+      <p class="role">BSc Student • Web & Linux Expert</p>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html" data-tooltip="Home"><span>Home</span></a></li>
+        <li><a href="education.html" data-tooltip="Education"><span>Education</span></a></li>
+        <li><a href="skills.html" data-tooltip="Skills"><span>Skills</span></a></li>
+        <li><a href="projects.html" data-tooltip="Projects"><span>Projects</span></a></li>
+        <li><a href="blog.html" data-tooltip="Blog"><span>Blog</span></a></li>
+        <li><a href="contact.html" class="active" data-tooltip="Contact"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a class="btn" href="#" onclick="alert('Download CV - replace with real CV link')">Download CV</a>
+      <div class="socials">
+        <a href="https://fuadit.me" target="_blank" rel="noopener">Website</a> |
+        <a href="https://linkedin.com/in/fuadhasan" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/fuadhasan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <button id="menu-toggle" class="menu-btn">☰</button>
+      <h1 class="site-title">Contact</h1>
+    </header>
+
+    <main class="content">
+      <section class="contact-intro card">
+        <h2>Let's Work Together</h2>
+        <p>I'm always interested in discussing new opportunities, collaborating on exciting projects, or simply connecting with fellow developers and tech enthusiasts.</p>
+      </section>
+
+      <div class="contact-grid">
+        <section class="contact-info card">
+          <h3>Get In Touch</h3>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-icon">📧</div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <a href="mailto:contact@fuadit.me">contact@fuadit.me</a>
+                <p>Best for project inquiries and professional discussions</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">🌐</div>
+              <div class="contact-details">
+                <h4>Website</h4>
+                <a href="https://fuadit.me" target="_blank">fuadit.me</a>
+                <p>Portfolio, blog, and more detailed project information</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">💼</div>
+              <div class="contact-details">
+                <h4>LinkedIn</h4>
+                <a href="https://linkedin.com/in/fuadhasan" target="_blank">linkedin.com/in/fuadhasan</a>
+                <p>Professional networking and career opportunities</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">💻</div>
+              <div class="contact-details">
+                <h4>GitHub</h4>
+                <a href="https://github.com/fuadhasan" target="_blank">github.com/fuadhasan</a>
+                <p>Code repositories and open-source contributions</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">📱</div>
+              <div class="contact-details">
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/8801234567890" target="_blank">+880 123 456 7890</a>
+                <p>Quick discussions and urgent project matters</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="availability">
+            <h4>Availability</h4>
+            <div class="availability-status">
+              <span class="status-indicator available"></span>
+              <span>Available for new projects</span>
+            </div>
+            <p><strong>Response Time:</strong> Usually within 24 hours</p>
+            <p><strong>Time Zone:</strong> Bangladesh Standard Time (GMT+6)</p>
+          </div>
+        </section>
+
+        <section class="contact-form-section card">
+          <h3>Send me a message</h3>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Company/Organization</label>
+              <input type="text" id="company" placeholder="Your company name (optional)">
+            </div>
+            
+            <div class="form-group">
+              <label for="project-type">Project Type</label>
+              <select id="project-type">
+                <option value="">Select project type</option>
+                <option value="web-development">Web Development</option>
+                <option value="system-admin">System Administration</option>
+                <option value="consultation">Technical Consultation</option>
+                <option value="maintenance">Website Maintenance</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="budget">Estimated Budget</label>
+              <select id="budget">
+                <option value="">Select budget range</option>
+                <option value="under-1k">Under $1,000</option>
+                <option value="1k-5k">$1,000 - $5,000</option>
+                <option value="5k-10k">$5,000 - $10,000</option>
+                <option value="10k-plus">$10,000+</option>
+                <option value="hourly">Hourly Rate</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" rows="6" placeholder="Please describe your project, timeline, and any specific requirements..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+
+      <section class="services-overview card">
+        <h3>Services I Offer</h3>
+        <div class="services-grid">
+          <div class="service-item">
+            <div class="service-icon">🌐</div>
+            <h4>Web Development</h4>
+            <p>Full-stack web applications, responsive design, and modern frameworks</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🗺️</div>
+            <h4>System Administration</h4>
+            <p>Linux server setup, configuration, monitoring, and maintenance</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">☁️</div>
+            <h4>Cloud Solutions</h4>
+            <p>Cloud deployment, containerization, and infrastructure optimization</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🎯</div>
+            <h4>Performance Optimization</h4>
+            <p>Website speed optimization, SEO, and user experience improvements</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🔧</div>
+            <h4>Technical Consultation</h4>
+            <p>Architecture planning, technology selection, and best practices</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">📊</div>
+            <h4>Maintenance & Support</h4>
+            <p>Ongoing website maintenance, updates, and technical support</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year6"></span> Fuad Hasan</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
